@@ -21,17 +21,21 @@ main:has(.hero){max-width:none;padding:0}
 .cards img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .card{border:1px solid #ddd;text-decoration:none;color:#333}
 .card h2,.card p{margin:.8rem 1rem}
-.blog::before{content:"";position:fixed;inset:0;z-index:-1;background:#dfeeee url("images/75674bf691b34949b2c40375ed91b33b-1600.jpg") center/cover}
-.blog header,.blog footer{background:#fff}
+.blog::before,.about::before{content:"";position:fixed;inset:0;z-index:-1;background:#dfeeee url("images/75674bf691b34949b2c40375ed91b33b-1600.jpg") center/cover}
+.blog header,.blog footer,.about header,.about footer{background:#fff}
 .blog main{max-width:760px;min-height:75vh}
-.blog h1{width:fit-content;background:#fff;padding:.5rem 1.2rem;margin:1.5rem 0}
+.blog h1,.about h1{width:fit-content;background:#fff;padding:.5rem 1.2rem;margin:1.5rem 0}
 .blog .cards{grid-template-columns:1fr;gap:1.2rem}
 .blog .card{display:flex;align-items:center;background:#fff}
 .blog .card img{width:40%;flex:none}
 .blog .card div{padding:.6rem .4rem;min-width:0}
 .date{color:#777;font-size:.9rem}
 footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
+.profile{display:grid;grid-template-columns:3fr 2fr;gap:1.2rem;align-items:start}
+.profile .text{background:#fff;padding:.4rem 1.4rem}
+.profile img{width:100%;height:auto;display:block}
 .home{font-family:"Uncial Antiqua",Marcellus,Georgia,serif}
 .home .hero p,.home footer{color:#006a4e}
 @media(max-width:900px){header{grid-template-columns:1fr;justify-items:center;gap:.4rem;padding:.8rem}nav{justify-content:center}}
+@media(max-width:700px){.profile{grid-template-columns:1fr}}
 @media(max-width:600px){.brand{font-size:1.4rem}nav{gap:.3rem .9rem;font-size:.9rem}.blog .card{display:block}.blog .card img{width:100%}}
