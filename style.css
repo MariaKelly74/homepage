@@ -1,13 +1,14 @@
 *{box-sizing:border-box}
 body{margin:0;font:17px/1.65 Helvetica,Arial,sans-serif;color:#333;background:#fff}
 h1,h2,.brand{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.25}
+h1{font-family:"Uncial Antiqua",Marcellus,Georgia,serif;color:#006a4e}
 a{color:#0b5ad4;overflow-wrap:anywhere}
 html{scroll-padding-top:7rem}
 header{position:sticky;top:0;z-index:10;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;padding:1.2rem;background:#fff;border-bottom:1px solid #eee}
-.brand{font-size:1.8rem;letter-spacing:.08em;color:#333;text-decoration:none}
+.brand{font-family:"Uncial Antiqua",Marcellus,Georgia,serif;font-size:1.8rem;letter-spacing:.04em;color:#006a4e;text-shadow:1px 1px 0 #e3bc4a,2px 2px 2px rgba(201,154,30,.7);text-decoration:none}
 nav{display:flex;flex-wrap:wrap;gap:.5rem 2.5rem}
-nav a{color:#333;text-decoration:none}
-nav a[aria-current],nav a:hover{color:#0b5ad4}
+nav a{color:#006a4e;font-family:"Uncial Antiqua",Marcellus,Georgia,serif;text-decoration:none}
+nav a[aria-current],nav a:hover{text-decoration:underline;text-underline-offset:.3em}
 main{max-width:980px;margin:0 auto;padding:1rem 1.2rem 3rem}
 main:has(.hero){max-width:none;padding:0}
 .hero{min-height:80vh;display:flex;align-items:center;justify-content:center;background:#ddd center/cover;padding:1rem}
@@ -30,5 +31,7 @@ main:has(.hero){max-width:none;padding:0}
 .blog .card div{padding:.6rem .4rem;min-width:0}
 .date{color:#777;font-size:.9rem}
 footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
+.home{font-family:"Uncial Antiqua",Marcellus,Georgia,serif}
+.home .hero p,.home footer{color:#006a4e}
 @media(max-width:900px){header{grid-template-columns:1fr;justify-items:center;gap:.4rem;padding:.8rem}nav{justify-content:center}}
 @media(max-width:600px){.brand{font-size:1.4rem}nav{gap:.3rem .9rem;font-size:.9rem}.blog .card{display:block}.blog .card img{width:100%}}
