@@ -33,6 +33,7 @@ main:has(.hero){max-width:none;padding:0}
 footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
 .profile{display:grid;grid-template-columns:3fr 2fr;gap:1.2rem;align-items:start}
 .profile .text{background:#fff;padding:.4rem 1.4rem}
+.profile .photos{display:grid;gap:1.2rem}
 .profile img{width:100%;height:auto;display:block}
 .home{font-family:"Uncial Antiqua",Marcellus,Georgia,serif}
 .home .hero p,.home footer{color:#006a4e}
