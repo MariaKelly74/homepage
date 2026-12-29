@@ -77,3 +77,5 @@ footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
 .pair{display:grid;gap:1.5rem;margin:1.5rem 0}
 @media(min-width:760px){.pair{grid-template-columns:2fr 1fr;align-items:center}}
 .one{grid-template-columns:1fr;margin:0}
+.sub{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:1.35rem;color:#006a4e;margin:2.5rem 0 0}
+.divide+.sub{margin-top:0}
