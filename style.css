@@ -40,3 +40,8 @@ footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
 @media(max-width:900px){header{grid-template-columns:1fr;justify-items:center;gap:.4rem;padding:.8rem}nav{justify-content:center}}
 @media(max-width:700px){.profile{grid-template-columns:1fr}}
 @media(max-width:600px){.brand{font-size:1.4rem}nav{gap:.3rem .9rem;font-size:.9rem}.blog .card{display:block}.blog .card img{width:100%}}
+/* Picture captions: fade in on rollover, or sit under the picture on touch screens */
+.grid a:has(.caption){position:relative;display:block;align-self:start;text-decoration:none}
+.caption{display:block;padding:.7rem .9rem;background:#006a4e;color:#fff;border-top:3px solid #e3bc4a;font-family:"Uncial Antiqua",Marcellus,Georgia,serif;font-size:1rem;line-height:1.4}
+.caption:empty{display:none}
+@media(hover:hover){.caption{position:absolute;left:0;right:0;bottom:0;background:rgba(0,106,78,.92);opacity:0;transition:opacity .3s}.grid a:hover .caption,.grid a:focus-visible .caption{opacity:1}}
