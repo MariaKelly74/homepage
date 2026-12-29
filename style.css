@@ -55,7 +55,7 @@ footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
 .split ul{padding-left:1.2rem}
 /* Rows of pictures with a visible note beside them */
 .note{margin:0;align-self:center;color:#006a4e}
-@media(min-width:760px){.row3{grid-template-columns:2fr 1fr}.row4{grid-template-columns:1fr 1fr .8fr 1fr}}
+@media(min-width:760px){.row3{grid-template-columns:2fr 1fr}.row4{grid-template-columns:1fr 1fr 1fr}}
 /* Leaflet with four zoom points: roll over a corner to read it; on touch screens the four texts show underneath */
 .zoom4{position:relative;align-self:start}
 .zoom4 button{display:none}
