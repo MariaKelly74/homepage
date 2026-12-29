@@ -68,3 +68,4 @@ footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
 .zoom4 .tl+.pop,.zoom4 .bl+.pop{left:44%;transform-origin:left center}.zoom4 .tr+.pop,.zoom4 .br+.pop{right:44%;transform-origin:right center}.zoom4 .bl+.pop,.zoom4 .br+.pop{top:auto;bottom:0}
 .zoom4 button:hover+.pop,.zoom4 button:focus-visible+.pop{opacity:1;visibility:visible;transform:none}}
 .solo{grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto}
+.solo{gap:.4rem}
