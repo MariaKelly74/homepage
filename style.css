@@ -73,3 +73,6 @@ footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
 @media(min-width:600px){.row2{grid-template-columns:1fr 1fr}}
 .divide{border:0;border-top:2px solid #e3bc4a;margin:3rem 0}
 .apart{margin-top:6rem}
+.row3s{grid-template-columns:1fr 1fr 1fr;margin:0}
+.pair{display:grid;gap:1.5rem;margin:1.5rem 0}
+@media(min-width:760px){.pair{grid-template-columns:1fr 1fr}}
