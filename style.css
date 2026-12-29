@@ -56,3 +56,13 @@ footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
 /* Rows of pictures with a visible note beside them */
 .note{margin:0;align-self:center;color:#006a4e}
 @media(min-width:760px){.row3{grid-template-columns:1fr 1fr 1fr}.row4{grid-template-columns:1fr 1fr .8fr 1fr}}
+/* Leaflet with four zoom points: roll over a corner to read it; on touch screens the four texts show underneath */
+.zoom4{position:relative;align-self:start}
+.zoom4 button{display:none}
+.zoom4 .pop{margin-top:.6rem}
+@media(hover:hover) and (min-width:760px){
+.zoom4 button{display:block;position:absolute;width:42%;height:46%;padding:0;border:0;background:none;cursor:zoom-in}
+.zoom4 .tl{left:0;top:0}.zoom4 .tr{right:0;top:0}.zoom4 .bl{left:0;bottom:0}.zoom4 .br{right:0;bottom:0}
+.zoom4 button:hover,.zoom4 button:focus-visible{outline:3px solid #e3bc4a;outline-offset:-3px}
+.zoom4 .pop{position:absolute;left:calc(100% + 1rem);top:0;z-index:5;width:460px;max-width:none;margin:0;border:3px solid #e3bc4a;box-shadow:0 6px 24px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:scale(.4);transform-origin:left top;transition:transform .35s,opacity .2s,visibility .2s;pointer-events:none}
+.zoom4 button:hover+.pop,.zoom4 button:focus-visible+.pop{opacity:1;visibility:visible;transform:none}}
