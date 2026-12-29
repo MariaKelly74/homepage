@@ -49,3 +49,7 @@ footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
 @media(hover:hover){.grid .zoom{position:absolute;inset:0;height:100%;object-fit:cover;opacity:0;transform:scale(0.285);transform-origin:69.8% 95.5%;transition:transform .5s,opacity .2s}.grid a:hover .zoom,.grid a:focus-visible .zoom{opacity:1;transform:none}}
 .log{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 2rem;border-left:3px solid #e3bc4a;padding-left:1.2rem}
 .log h4{margin:.6rem 0 0;color:#006a4e}
+/* Gallery: text on one side, pictures on the other; stacked on phones */
+@media(min-width:760px){.split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start;margin-bottom:2.5rem}.pics-left .grid{order:-1}.split p:first-child,.split ul{margin-top:0}.split .grid{margin:.4rem 0 0}}
+.split .grid{grid-template-columns:1fr 1fr}
+.split ul{padding-left:1.2rem}
