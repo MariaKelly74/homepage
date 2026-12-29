@@ -21,10 +21,10 @@ main:has(.hero){max-width:none;padding:0}
 .cards img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .card{border:1px solid #ddd;text-decoration:none;color:#333}
 .card h2,.card p{margin:.8rem 1rem}
-.blog::before,.about::before{content:"";position:fixed;inset:0;z-index:-1;background:#dfeeee url("images/75674bf691b34949b2c40375ed91b33b-1600.jpg") center/cover}
-.blog header,.blog footer,.about header,.about footer{background:#fff}
+.blog::before,.about::before,.gallery::before{content:"";position:fixed;inset:0;z-index:-1;background:#dfeeee url("images/75674bf691b34949b2c40375ed91b33b-1600.jpg") center/cover}
+.blog header,.blog footer,.about header,.about footer,.gallery header,.gallery footer{background:#fff}
 .blog main{max-width:760px;min-height:75vh}
-.blog h1,.about h1{width:fit-content;background:#fff;padding:.5rem 1.2rem;margin:1.5rem 0}
+.blog h1,.about h1,.gallery h1{width:fit-content;background:#fff;padding:.5rem 1.2rem;margin:1.5rem 0}
 .blog .cards{grid-template-columns:1fr;gap:1.2rem}
 .blog .card{display:flex;align-items:center;background:#fff}
 .blog .card img{width:40%;flex:none}
@@ -79,3 +79,12 @@ footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
 .one{grid-template-columns:1fr;margin:0}
 .sub{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:1.35rem;color:#006a4e;margin:2.5rem 0 0}
 .divide+.sub{margin-top:0}
+/* Gallery: white boxes behind the writing so it reads clearly on the pattern */
+.gallery h2,.gallery .sub{width:fit-content;background:#fff;padding:.4rem 1.2rem}
+.gallery .split>div:not(.grid),.gallery .refs{background:#fff;padding:1rem 1.4rem}
+.gallery .split>div:not(.grid)>:last-child{margin-bottom:0}
+.gallery .note{background:#fff;padding:.6rem 1rem;justify-self:start}
+.gallery .pair p{background:#fff;padding:1rem 1.4rem;margin:1rem 0 0}
+.gallery .refs{margin-top:3rem}
+.gallery .refs h2{padding:0;margin:0}
+.gallery .divide{border-top-width:4px}
