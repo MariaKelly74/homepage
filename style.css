@@ -94,3 +94,5 @@ footer{text-align:center;padding:2rem;color:#777;border-top:1px solid #eee}
 .back{width:fit-content;background:#fff;padding:.3rem .9rem;margin:1rem 0 0}
 .four{grid-template-columns:1fr 1fr}
 @media(min-width:760px){.four{grid-template-columns:repeat(4,1fr)}}
+.split .one{grid-template-columns:1fr}
+@media(min-width:600px){.row3c{grid-template-columns:repeat(3,1fr)}}
